@@ -4212,25 +4212,7 @@
       phone: phone,
       move_date: date,
       message: details,
-      to_email: 'emigargut3@gmail.com'
-    }).catch(function(){});
-    emailjs.send('service_5jm9nl9', 'template_7ni8mad', {
-      from_name: name,
-      phone: phone,
-      move_date: date,
-      message: details,
-      to_email: 'affordabletransport@hotmail.com'
-    }).catch(function(){});
-    emailjs.send('service_5jm9nl9', 'template_7ni8mad', {
-      from_name: name,
-      phone: phone,
-      move_date: date,
-      message: details,
-      to_email: 'info@affordablemovers.com'
-    }).catch(function(){});
-    fetch('https://ntfy.sh/ambc-bookings-emi', {
-      method: 'POST',
-      body: msg
+      to_email: 'info@affordablemoversbc.com'
     }).catch(function(){});
     var newLead = { id: 'q-' + Date.now(), ts: new Date().toISOString(), name: name, phone: phone, email: email, serviceType: type, fromVal: from, toVal: to, date: date, notes: notes, status: 'new' };
     var JBIN_KEY = 'JSONBIN_API_KEY';
@@ -4260,18 +4242,7 @@
       phone: phone,
       move_date: date,
       message: 'Callback request from website lead form',
-      to_email: 'emigargut3@gmail.com'
-    }).catch(function(){});
-    emailjs.send('service_5jm9nl9', 'template_7ni8mad', {
-      from_name: name,
-      phone: phone,
-      move_date: date,
-      message: 'Callback request from website lead form',
-      to_email: 'info@affordablemovers.com'
-    }).catch(function(){});
-    fetch('https://ntfy.sh/ambc-bookings-emi', {
-      method: 'POST',
-      body: 'Callback request: ' + name + ' · ' + phone + ' · Move date: ' + date
+      to_email: 'info@affordablemoversbc.com'
     }).catch(function(){});
     document.getElementById('cb-success').style.display = 'block';
     document.getElementById('callback-form').reset();
@@ -4545,13 +4516,7 @@
     try {
       await fetch('https://api.emailjs.com/api/v1.0/email/send', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...emailPayload, template_params: { ...emailPayload.template_params, to_email: 'emigargut3@gmail.com' } })
-      });
-    } catch (_) {}
-    try {
-      await fetch('https://api.emailjs.com/api/v1.0/email/send', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...emailPayload, template_params: { ...emailPayload.template_params, to_email: 'affordabletransport@hotmail.com' } })
+        body: JSON.stringify({ ...emailPayload, template_params: { ...emailPayload.template_params, to_email: 'info@affordablemoversbc.com' } })
       });
     } catch (_) {}
 
